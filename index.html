@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>موقعي الشخصي - CV</title>
+    <style>
+        :root {
+            --dark-color: #1a2a3a;
+            --sidebar-color: #243447;
+            --text-main: #333;
+            --text-light: #fff;
+            --bg-light: #f0f2f5;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-light);
+            display: flex;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .cv-container {
+            display: flex;
+            width: 100%;
+            max-width: 800px;
+            background: white;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            min-height: 100vh;
+            border-radius: 12px;
+            overflow: hidden;
+        }
+
+        /* العمود الجانبي */
+        .sidebar {
+            width: 35%;
+            background-color: var(--sidebar-color);
+            color: var(--text-light);
+            padding: 40px 20px;
+        }
+
+        .profile-section {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .profile-img {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            border: 4px solid rgba(255,255,255,0.2);
+            object-fit: cover;
+            margin-bottom: 15px;
+            background-color: #eee;
+        }
+
+        .sidebar h2 {
+            font-size: 1.5rem;
+            margin-bottom: 5px;
+        }
+
+        .sidebar .job-title {
+            font-size: 0.9rem;
+            color: #bdc3c7;
+            margin-bottom: 20px;
+        }
+
+        .sidebar-section {
+            margin-bottom: 25px;
+        }
+
+        .sidebar-section h3 {
+            font-size: 1.1rem;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+            padding-bottom: 5px;
+            margin-bottom: 10px;
+        }
+
+        .sidebar-section ul {
+            list-style: none;
+        }
+
+        .sidebar-section ul li {
+            font-size: 0.9rem;
+            margin-bottom: 10px;
+        }
+
+        /* المحتوى الرئيسي */
+        .main-content {
+            width: 65%;
+            padding: 50px 40px;
+            color: var(--text-main);
+        }
+
+        .main-section {
+            margin-bottom: 40px;
+        }
+
+        .main-section h3 {
+            color: var(--dark-color);
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+            border-right: 4px solid var(--sidebar-color);
+            padding-right: 10px;
+        }
+
+        .main-section p {
+            line-height: 1.7;
+            font-size: 1rem;
+            color: #444;
+        }
+
+        .item {
+            margin-bottom: 20px;
+        }
+
+        .item h4 {
+            color: #2c3e50;
+            font-size: 1.1rem;
+            margin-bottom: 5px;
+        }
+
+        /* جعل الموقع متوافق مع الجوال */
+        @media (max-width: 650px) {
+            .cv-container {
+                flex-direction: column;
+            }
+            .sidebar, .main-content {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="cv-container">
+        <aside class="sidebar">
+            <div class="profile-section">
+                <img src="20260116_173439.jpg" alt="صورة الشخصية" class="profile-img">
+                <h2>ياسين</h2>
+                <p class="job-title">مطور ويب ناشئ</p>
+            </div>
+
+            <div class="sidebar-section">
+                <h3>التواصل</h3>
+                <ul>
+                    <li>📍 الجزائر</li>
+                    <li>📧 kacireyacine21@gmail.com</li>
+                </ul>
+            </div>
+
+            <div class="sidebar-section">
+                <h3>المهارات</h3>
+                <ul>
+                    <li>HTML / CSS</li>
+                    <li>Python (Flask)</li>
+                    <li>UI/UX Design</li>
+                </ul>
+            </div>
+
+            <div class="sidebar-section">
+                <h3>الهوايات</h3>
+                <ul>
+                    <li>🎮 ألعاب المحاكاة</li>
+                    <li>⚽ كرة القدم</li>
+                    <li>📚 تعلم اللغات</li>
+                </ul>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <section class="main-section">
+                <h3>نبذة شخصية</h3>
+                <p>
+                    أنا مبرمج ويب مهتم بتطوير واجهات المستخدم والبرمجيات الخلفية. أحب بناء مشاريع تخدم الناس وتسهل حياتهم اليومية، وأعمل حالياً على تطوير مهاراتي في لغة Python.
+                </p>
+            </section>
+
+            <section class="main-section">
+                <h3>المشاريع</h3>
+                <div class="item">
+                    <h4>تطبيق تعلم اللغات</h4>
+                    <p>مشروع شامل لتعليم اللغات يعتمد على نظام المستويات وقاعدة بيانات ضخمة لدعم لغات متعددة.</p>
+                </div>
+            </section>
+
+            <section class="main-section">
+                <h3>التعليم</h3>
+                <div class="item">
+                    <h4>طالب ثانوي</h4>
+                    <p>أدرس في الجزائر وأطور مهاراتي البرمجية بشكل مستمر من خلال المشاريع الشخصية.</p>
+                </div>
+            </section>
+        </main>
+    </div>
+</body>
+</html>
